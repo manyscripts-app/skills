@@ -34,10 +34,10 @@ https://www.manyscripts.com/api/mcp
 
 The client opens a browser window to sign in to ManyScripts the first time it uses the server. Do not ask the user for a key for MCP.
 
-Quickest way, for every supported app at once (once published):
+Quickest way, for every supported app at once:
 
 ```bash
-npx -y manyscripts init
+npx -y github:manyscripts-app/cli init
 ```
 
 It finds the AI apps on the machine, backs up each config file, and adds the server.
