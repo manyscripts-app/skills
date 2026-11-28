@@ -1,6 +1,6 @@
-# ManyScripts skills
+# Video transcript skills for AI agents (TikTok, YouTube, Instagram, X)
 
-Agent skills for [ManyScripts](https://www.manyscripts.com): transcripts of TikTok, YouTube, Instagram, X, Facebook, Xiaohongshu (RedNote), Bluesky and LinkedIn videos, for AI agents and app code.
+These agent skills let Claude Code, Cursor, Codex, Gemini CLI and other AI agents get the transcript of a video from its link. They work with TikTok, YouTube (Shorts, long videos and livestreams), Instagram Reels, X, Facebook, Xiaohongshu (RedNote), Bluesky and LinkedIn. The transcripts come from [ManyScripts](https://www.manyscripts.com), through its MCP server or its REST API.
 
 ## Install
 
@@ -8,18 +8,50 @@ Agent skills for [ManyScripts](https://www.manyscripts.com): transcripts of TikT
 npx skills add manyscripts-app/skills
 ```
 
-Works with Claude Code, Codex, Cursor, Gemini CLI and the other agents the [skills CLI](https://github.com/vercel-labs/skills) supports.
+This works with every agent the [skills CLI](https://github.com/vercel-labs/skills) supports.
 
 ## Skills
 
 | Skill | What it does |
 |---|---|
+| [`video-transcript`](skills/video-transcript/SKILL.md) | Gets the transcript, timings, caption and stats from a video link, through MCP or the REST API |
 | [`manyscripts-setup`](skills/manyscripts-setup/SKILL.md) | Connects the ManyScripts MCP server to your AI app, or sets up an API key for your code |
-| [`manyscripts-transcribe`](skills/manyscripts-transcribe/SKILL.md) | Gets the transcript, timings, caption and stats from a video link, through MCP or the REST API |
+
+## Platforms
+
+| Platform | What it reads |
+|---|---|
+| TikTok | Videos |
+| YouTube | Shorts, long videos and livestreams |
+| Instagram | Reels and video posts |
+| X (Twitter) | Video posts |
+| Facebook | Videos, Reels, Watch and Live replays |
+| Xiaohongshu (RedNote) | Video notes |
+| Bluesky | Video posts |
+| LinkedIn (beta) | Public video posts |
+
+## FAQ
+
+### Does it work when a video has no captions?
+
+Yes. ManyScripts uses the captions when the video has them and transcribes the audio when it does not.
+
+### Do I need an API key?
+
+Not for MCP. Your AI app opens a sign-in page the first time it uses ManyScripts. The REST API, for your own code, uses a key from your ManyScripts dashboard.
+
+### Is there a free plan?
+
+Yes. A free account gets 5 transcripts a day through MCP, for videos up to 20 minutes when they are transcribed from audio. Pro ($10 a month) gives 500 a day and the REST API.
+
+### Can it search YouTube?
+
+Yes, on Pro. The MCP server also has a `searchYouTubeVideos` tool.
 
 ## Links
 
 - MCP server: `https://www.manyscripts.com/api/mcp` (OAuth, works on the Free plan)
+- One-command setup for your AI apps: [manyscripts-app/cli](https://github.com/manyscripts-app/cli)
 - REST API spec: https://www.manyscripts.com/api/v1/openapi.json (Pro or Studio)
 - Docs for AI tools: https://www.manyscripts.com/llms.txt
 

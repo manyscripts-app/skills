@@ -78,4 +78,4 @@ After adding it, tell the user to restart the app. The tools are `extractTranscr
 | 429 with `limitReached: true` | Daily limit reached | Wait until the time in `message` |
 | 429 without it | Over 60 requests a minute | Slow down and retry |
 
-Next step: to fetch a transcript, use the `manyscripts-transcribe` skill.
+Next step: to fetch a transcript, use the `video-transcript` skill.

@@ -1,5 +1,5 @@
 ---
-name: manyscripts-transcribe
+name: video-transcript
 description: Get the spoken transcript, timed segments, caption and stats of a TikTok, YouTube (Shorts, long videos, livestreams), Instagram Reel, X/Twitter, Facebook, Xiaohongshu (RedNote), Bluesky or LinkedIn video from its link, with ManyScripts. Use when the user pastes a video link and wants what was said, wants to summarize, quote, translate or repurpose a video, or when app code needs transcripts from social video URLs.
 license: MIT
 metadata:
@@ -13,7 +13,7 @@ inputs:
     required: false
 ---
 
-# ManyScripts transcribe
+# Video transcript (ManyScripts)
 
 ## Pick the path
 
