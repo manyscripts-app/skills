@@ -25,4 +25,4 @@ Works with Claude Code, Codex, Cursor, Gemini CLI and the other agents the [skil
 
 ## License
 
-MIT
+Copyright (c) 2026 ManyScripts. All rights reserved.
