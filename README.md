@@ -57,4 +57,4 @@ Yes, on Pro. The MCP server also has a `searchYouTubeVideos` tool.
 
 ## License
 
-MIT
+Copyright (c) 2026 ManyScripts. All rights reserved.
