@@ -68,6 +68,7 @@ Yes, on Pro. The MCP server also has a `searchYouTubeVideos` tool.
 
 ## Links
 
+- Developer page (API keys, plans, examples): https://www.manyscripts.com/developers
 - MCP server: `https://www.manyscripts.com/api/mcp` (OAuth, works on the Free plan)
 - One-command setup for your AI apps: [manyscripts-app/cli](https://github.com/manyscripts-app/cli)
 - REST API spec: https://www.manyscripts.com/api/v1/openapi.json (Pro or Studio)
