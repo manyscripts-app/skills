@@ -1,0 +1,12 @@
+{
+  "name": "manyscripts-app",
+  "description": "ManyScripts plugins for Claude Code",
+  "owner": { "name": "ManyScripts", "url": "https://www.manyscripts.com" },
+  "plugins": [
+    {
+      "name": "manyscripts",
+      "source": "./",
+      "description": "Video transcripts and creator analysis for TikTok, YouTube, Instagram, X and more"
+    }
+  ]
+}

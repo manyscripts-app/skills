@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "manyscripts": {
+      "type": "http",
+      "url": "https://www.manyscripts.com/api/mcp"
+    }
+  }
+}

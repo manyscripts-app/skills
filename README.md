@@ -10,11 +10,29 @@ npx skills add manyscripts-app/skills
 
 This works with every agent the [skills CLI](https://github.com/vercel-labs/skills) supports.
 
+### Claude Code plugin
+
+The plugin adds the skills, the MCP server and 2 slash commands in one step:
+
+```
+/plugin install manyscripts --marketplace manyscripts-app/skills
+```
+
+On older Claude Code versions:
+
+```
+/plugin marketplace add manyscripts-app/skills
+/plugin install manyscripts@manyscripts-app
+```
+
+Then type `/manyscripts:transcript` and a video link, or `/manyscripts:creator` and a creator's name or video links.
+
 ## Skills
 
 | Skill | What it does |
 |---|---|
 | [`video-transcript`](skills/video-transcript/SKILL.md) | Gets the transcript, timings, caption and stats from a video link, through MCP or the REST API |
+| [`creator-analysis`](skills/creator-analysis/SKILL.md) | Reads 5 to 10 of a creator's videos and explains their hooks, structure, length and top videos, then suggests new ideas in their style |
 | [`manyscripts-setup`](skills/manyscripts-setup/SKILL.md) | Connects the ManyScripts MCP server to your AI app, or sets up an API key for your code |
 
 ## Platforms
