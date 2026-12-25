@@ -1,7 +1,5 @@
 # Video transcript skills for AI agents: TikTok, Instagram, YouTube and more
 
-[![skills.sh](https://skills.sh/b/manyscripts-app/skills)](https://skills.sh/manyscripts-app/skills)
-
 Claude, Cursor and Codex can't watch a video from its link. These skills let them read it: every word that was said, the caption and the numbers. Then they can find the hooks, study a creator or turn the video into your next post.
 
 **Free account. No API key. 9 platforms.** The transcripts come from [ManyScripts](https://www.manyscripts.com).
