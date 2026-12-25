@@ -8,6 +8,8 @@ Claude, Cursor and Codex can't watch a video from its link. These skills let the
 
 ![A table of the real opening lines of 5 NASA TikToks, made with the video-hooks skill](assets/video-hooks-example.png)
 
+*A real result from `video-hooks`, shortened. December 2026.*
+
 ## Install
 
 ```bash

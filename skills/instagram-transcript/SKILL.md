@@ -31,7 +31,7 @@ Each post read uses 1 transcript from the user's daily allowance (5 a day on Fre
 - `transcript`: the spoken words, all of them.
 - `segments`: the same words with start and end seconds, when there is timing.
 - `caption`: what the creator wrote under the post. Not spoken.
-- Likes, comments and upload date. The view count is often missing on Instagram. A missing number is unknown, not zero, so do not rank Reels by views you do not have.
+- Likes, comments and upload date. The view count is often missing on Instagram, and the length sometimes is. A missing number is unknown, not zero, so do not rank Reels by views you do not have.
 - For a carousel: the caption and the text on each slide, in order. Call it slide text, not speech.
 
 ## Answer
@@ -39,9 +39,10 @@ Each post read uses 1 transcript from the user's daily allowance (5 a day on Fre
 - Asked for the transcript: give all of it, word for word. Do not swap it for a summary.
 - Keep the spoken words, the caption and slide text apart, and label each one.
 - Asked for a summary, translation, quotes or a script: work from the transcript, and quote the exact words.
+- Asked for SRT: use the real start and end times. If a segment has no `end`, use the start of the next one, or the length of the video for the last. No segments means no SRT; say so.
 - For a carousel, keep the slide order and number the slides. The order is part of the message.
 
-If the tool finds no speech (music only), say that and offer the caption. Do not guess the words.
+If the tool answers with an error that says "nothing spoken was found", do not try the same link again. Say the Reel has no speech and offer the caption, which comes back with that answer. It does not use the daily allowance. Do not guess the words.
 
 For a Reel you get the words, not the pictures. Do not describe what is shown on screen, or text that only appears in the video.
 
