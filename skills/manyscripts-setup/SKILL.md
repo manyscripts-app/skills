@@ -1,9 +1,10 @@
 ---
 name: manyscripts-setup
 description: Connect ManyScripts to an AI agent or an app so it can get transcripts of TikTok, YouTube, Instagram, X, Facebook, Xiaohongshu (RedNote), Bluesky and LinkedIn videos, and the text of Threads posts. Use when the user wants to add the ManyScripts MCP server to Claude Code, Claude Desktop, ChatGPT, Cursor, Windsurf, VS Code, Codex or Gemini CLI, when an app needs `MANYSCRIPTS_API_KEY`, or when a ManyScripts call answers 401, 402 or 403.
+license: MIT
 metadata:
   author: manyscripts
-  version: "0.1.1"
+  version: "0.1.2"
   homepage: https://www.manyscripts.com
   source: https://github.com/manyscripts-app/skills
 inputs:
