@@ -1,9 +1,9 @@
 ---
 name: video-transcript
-description: Get the spoken transcript, timed segments, caption and stats of a TikTok, YouTube (Shorts, long videos, livestreams), Instagram Reel, X/Twitter, Facebook, Xiaohongshu (RedNote), Bluesky or LinkedIn video from its link, with ManyScripts. Use when the user pastes a video link and wants what was said, wants to summarize, quote, translate or repurpose a video, or when app code needs transcripts from social video URLs.
+description: Get the spoken transcript, timed segments, caption and stats of a TikTok, YouTube (Shorts, long videos, livestreams), Instagram Reel, X/Twitter, Facebook, Xiaohongshu (RedNote), Bluesky or LinkedIn video, or the text of a Threads post, from its link, with ManyScripts. Use when the user pastes a video link and wants what was said, wants to summarize, quote, translate or repurpose a video, or when app code needs transcripts from social video URLs.
 metadata:
   author: manyscripts
-  version: "0.1.0"
+  version: "0.1.1"
   homepage: https://www.manyscripts.com
   source: https://github.com/manyscripts-app/skills
 inputs:
@@ -16,7 +16,7 @@ inputs:
 
 ## Pick the path
 
-1. If a `manyscripts` MCP server is connected (the tool `extractTranscript` is available), call `extractTranscript` with the video link. Done.
+1. If a `manyscripts` MCP server is connected (the tool `extractTranscript` is available), call `extractTranscript` with the video link. Done. For a long list of links the user wants as one batch, call `startBulkTranscriptJob` instead: it returns a link to the batch page, not the transcripts.
 2. Otherwise, if `MANYSCRIPTS_API_KEY` is set, call the REST API below.
 3. Otherwise, use the `manyscripts-setup` skill first.
 
@@ -85,9 +85,9 @@ Failed calls return `message`, and usually `code` and `retryable`.
 - `retryable: true` (for example `RATE_LIMITED`, `DOWNLOAD_TIMEOUT`, `EXTRACTOR_FAILED`, `SERVER_BUSY`, `NO_SPEECH`): wait a little and try once more.
 - `retryable: false` (for example `UNSUPPORTED_URL`, `YOUTUBE_MOVIE`, `INVALID_REQUEST`): do not retry. Show `message` to the user.
 - `cooldown: true`: this link failed for this account in the last 30 minutes. Move on to the next link.
-- 401, 403 and daily limits: see the `manyscripts-setup` skill.
+- 401, 402, 403 and limits: see the `manyscripts-setup` skill.
 
-Failed extractions do not count against the daily limit.
+Failed extractions cost no credits and do not count against the daily limit.
 
 ## Good habits
 

@@ -1,6 +1,6 @@
 # Video transcript skills for AI agents (TikTok, YouTube, Instagram, X)
 
-These agent skills let Claude Code, Cursor, Codex, Gemini CLI and other AI agents get the transcript of a video from its link. They work with TikTok, YouTube (Shorts, long videos and livestreams), Instagram Reels, X, Facebook, Xiaohongshu (RedNote), Bluesky and LinkedIn. The transcripts come from [ManyScripts](https://www.manyscripts.com), through its MCP server or its REST API.
+These agent skills let Claude Code, Cursor, Codex, Gemini CLI and other AI agents get the transcript of a video from its link. They work with TikTok, YouTube (Shorts, long videos and livestreams), Instagram Reels, X, Facebook, Xiaohongshu (RedNote), Bluesky and LinkedIn, and they read the text of Threads posts. The transcripts come from [ManyScripts](https://www.manyscripts.com), through its MCP server or its REST API.
 
 ## Install
 
@@ -39,14 +39,17 @@ Then type `/manyscripts:transcript` and a video link, or `/manyscripts:creator` 
 
 | Platform | What it reads |
 |---|---|
-| TikTok | Videos |
+| TikTok | Videos and photo posts |
 | YouTube | Shorts, long videos and livestreams |
-| Instagram | Reels and video posts |
+| Instagram | Reels, video posts and carousels |
 | X (Twitter) | Video posts |
 | Facebook | Videos, Reels, Watch and Live replays |
-| Xiaohongshu (RedNote) | Video notes |
+| Xiaohongshu (RedNote) | Video notes and photo notes |
 | Bluesky | Video posts |
-| LinkedIn (beta) | Public video posts |
+| LinkedIn (beta) | Public video, document and picture posts |
+| Threads | Text posts and the author's follow-ups, or the speech in a video |
+
+Photo posts, carousels and documents are read through MCP. The REST API reads videos and Threads posts only.
 
 ## FAQ
 
@@ -60,18 +63,22 @@ Not for MCP. Your AI app opens a sign-in page the first time it uses ManyScripts
 
 ### Is there a free plan?
 
-Yes. A free account gets 5 transcripts a day through MCP, for videos up to 20 minutes when they are transcribed from audio. Pro ($10 a month) gives 500 a day and the REST API.
+Yes. A free account gets 5 transcripts a day through MCP, for videos up to 20 minutes. Pro ($10 a month) gives 500 a day. The REST API needs its own API plan (from $7 a month) or a credit top-up; Pro and Studio do not include it. See the [API plans](https://www.manyscripts.com/developers#api-plans).
 
 ### Can it search YouTube?
 
-Yes, on Pro. The MCP server also has a `searchYouTubeVideos` tool.
+Yes, on Pro and Studio, with the `searchYouTubeVideos` tool.
+
+### What else can the MCP server do?
+
+It has 4 tools. `extractTranscript` reads one link. `startBulkTranscriptJob` runs a list of links as one batch. `listCreatorVideos` lists a TikTok or YouTube creator's recent videos. `searchYouTubeVideos` finds YouTube videos on a topic.
 
 ## Links
 
 - Developer page (API keys, plans, examples): https://www.manyscripts.com/developers
 - MCP server: `https://www.manyscripts.com/api/mcp` (OAuth, works on the Free plan)
 - One-command setup for your AI apps: [manyscripts-app/cli](https://github.com/manyscripts-app/cli)
-- REST API spec: https://www.manyscripts.com/api/v1/openapi.json (Pro or Studio)
+- REST API spec: https://www.manyscripts.com/api/v1/openapi.json (needs an API plan or a credit top-up)
 - Docs for AI tools: https://www.manyscripts.com/llms.txt
 
 ## License
